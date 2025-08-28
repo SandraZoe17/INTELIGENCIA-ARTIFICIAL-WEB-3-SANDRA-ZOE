@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>INTELIGENCIA ARTIFICIAL</title>
+    <div style="text-align:center; color:green; font-family:Broadway; font-size:16pt; text-transform:uppercase;">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body style="background-color: rgb(240, 240, 23); width: 900px; height: auto; border: 2px dotted black; margin-right: 100px; padding: 20px;"> 
+
+    <!-- Publicidad izquierda -->
+    <aside class="publicidad">
+        <img src="img/gif1.gif" width="170"
+       > <img src="img/giphy2.gif" width="170"
+        ><img src="img/giphy (3).gif"width="170"
+   ></aside>
+
+    <!-- Contenedor principal -->
+    <div class="contenedor">
+
+        <!-- Título -->
+        <h1 class="titulo">INTELIGENCIA ARTIFICIAL</h1>
+
+        <!-- Menú desplegable -->
+         <!-- MENÚ DESPLEGABLE -->
+<nav class="menu">
+  <ul style="list-style:none; margin:0; padding:0; background-color:#eee; width:250px;">
+    <li style="position:relative;">
+      <a href="#" style="display:block; padding:8px; background-color:green; color:white; text-decoration:none;">ASPECTOS</a>
+      <ul style="display:none; position:absolute; left:250px; top:0; list-style:none; margin:0; padding:0; background-color:#ddd; width:200px;">
+        <li style="position:relative;">
+          <a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">APRENDIZAJE</a>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">AUTOMATIZACIÓN</a>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">CREATIVIDAD</a>
+      </ul>
+    </li>
+
+    <li style="position:relative;">
+      <a href="#" style="display:block; padding:8px; background-color:green; color:white; text-decoration:none;">IMPACTOS</a>
+      <ul style="display:none; position:absolute; left:250px; top:0; list-style:none; margin:0; padding:0; background-color:#ddd; width:200px;">
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">EMPLEO</a>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">ÉTICA</a></li>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">EDUCACIÓN</a></li>
+      </ul>
+    </li>
+
+    <li style="position:relative;">
+      <a href="#" style="display:block; padding:8px; background-color:green; color:white; text-decoration:none;">SOLUCIONES</a>
+      <ul style="display:none; position:absolute; left:250px; top:0; list-style:none; margin:0; padding:0; background-color:#ddd; width:200px;">
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">REGULACIÓN</a></li>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">CAPACITACIÓN</a></li>
+        <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">INNOVACIÓN</a></li>
+      </ul>
+    </li>
+
+    <!-- ORGANIZACIONES: agregado con tercer nivel dentro de cada organización -->
+    <li style="position:relative;">
+      <a href="#" style="display:block; padding:8px; background-color:green; color:white; text-decoration:none;">TIPOS/APPS</a>
+      <ul style="display:none; position:absolute; left:250px; top:0; list-style:none; margin:0; padding:0; background-color:#ddd; width:220px;">
+        <li style="position:relative;">
+          <a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">CHAT GPT</a>
+          <ul style="display:none; position:absolute; left:200px; top:0; list-style:none; margin:0; padding:0; background-color:#ccc; width:200px;">
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">ASISTENTE VIRTUAL</a></li>
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">GNERADOR DE TEXTO</a></li>
+          </ul>
+        </li>
+        <li style="position:relative;">
+          <a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">DEEP SEEK IA</a>
+          <ul style="display:none; position:absolute; left:200px; top:0; list-style:none; margin:0; padding:0; background-color:#ccc; width:200px;">
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">BÚSQUEDA AVANZADA</a></li>
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">DATOS COMPLEJOS</a></li>
+          </ul>
+        </li>
+        <li style="position:relative;">
+          <a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">GROK</a>
+          <ul style="display:none; position:absolute; left:200px; top:0; list-style:none; margin:0; padding:0; background-color:#ccc; width:200px;">
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">ANALISÍS INTELIGENTE</a></li>
+            <li><a href="#" style="display:block; padding:8px; text-decoration:none; color:black;">LENGUAJE NATURAL</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+
+  </ul>
+</nav>
+
+<!-- Script para que funcione el menú (solo dentro de .menu) -->
+<script>
+  // usamos :scope > ul para mostrar/ocultar solamente el submenú directo
+  document.querySelectorAll(".menu li").forEach(function(li) {
+    li.addEventListener("mouseover", function() {
+      const submenu = li.querySelector(":scope > ul");
+      if (submenu) submenu.style.display = "block";
+    });
+    li.addEventListener("mouseout", function() {
+      const submenu = li.querySelector(":scope > ul");
+      if (submenu) submenu.style.display = "none";
+    });
+  });
+</script>
+<!-- Slider -->
+        <div class="slider">
+            <img src="https://i0.wp.com/prometeusgs.com/wp-content/uploads/2019/02/inteligencia-artificial-en-la-empresa.jpg" width="200">
+            <img src="https://cdn.udax.edu.mx/blog/2025-03-07/como-la-inteligencia-artificial-impacta-nuestra-vida-cotidiana_1.jpg" width="200">
+            <img src="https://comunicagenia.com/wp-content/uploads/2024/10/inteligencia-artificial-piensa-por-si-misma-980x560.jpg" width="200">
+            <img src="https://klog.co/hubfs/person-using-ai-tool-job%20%281%29.jpg" width="200">
+            <img src="https://soaint.com/wp-content/uploads/2024/06/inteligencia-artificial-empleo.jpeg" width="200">
+        </div>
+
+        <!-- Primer párrafo -->
+        <p>
+            La inteligencia artificial (IA) se ha convertido en una de las tecnologías más influyentes de nuestro tiempo, con aspectos que abarcan desde el aprendizaje 
+            automático hasta la automatización de procesos. Entre los principales aspectos que definen a la IA se encuentran la innovación, el análisis y la automatización,
+             ya que permite desarrollar sistemas capaces de aprender, razonar y tomar decisiones sin intervención humana constante. Estos elementos han permitido que la IA se 
+             inserte en diferentes áreas como la educación, la medicina, las finanzas y el entretenimiento.  
+        </p>
+
+        
+                     <img class="imagen-parrafo" src="https://iaeducativa.org/wp-content/uploads/2024/02/10004b75-3707-4afa-9adc-8808843f266a.jpg" width="200">
+                     <img class="imagen-parrafo" src="https://pinion.education/wp-content/uploads/2020/02/024_IAeducacion_02.jpg" width="200" height="100">
+                     <img class="imagen-parrafo" src="https://mexico.unir.net/wp-content/uploads/sites/6/2021/10/medicina_ia_shutterstock_618326639.jpg" width="200">
+
+        <!-- Segundo párrafo -->
+        <p>
+            En cuanto a los impactos, la IA ha generado transformaciones profundas tanto positivas como negativas. Por un lado, impulsa la productividad, reduce tiempos de
+             trabajo y abre nuevas oportunidades en investigación y desarrollo. Sin embargo, también existen riesgos como la pérdida de empleos en ciertos sectores, la 
+             dependencia tecnológica y problemas éticos relacionados con la privacidad de los datos. Estos impactos muestran la necesidad de un manejo responsable y consciente 
+             de esta tecnología emergente.
+        </p>
+        <img class="imagen-parrafo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqXTtE0lPGUNXpIaQ5IWAzT23YmqHJNwoXMg&s" width="200">
+        <img class="imagen-parrafo" src="https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2023/03/29/16801142619293.jpg" width="200">
+        <img class="imagen-parrafo" src="https://ingenieriadesoftware.es/wp-content/uploads/2019/01/Robot-empleo.jpg" width="200">
+
+
+        <!-- Tercer párrafo -->
+        <p>
+           Las soluciones que se proponen frente a los retos de la IA incluyen una regulación clara que garantice el uso ético, la capacitación continua de los trabajadores
+            para adaptarse a los cambios tecnológicos y la implementación de sistemas de seguridad que protejan la información. Además, fomentar una educación digital desde 
+            etapas tempranas puede ayudar a que la sociedad en general se integre de manera más segura y eficaz al uso de estas herramientas.
+        </p>
+        <img class="imagen-parrafo" src="https://www.uoc.edu/es/news/2024/cinco-claves-sobre-la-nueva-ley-inteligencia-artificial-de-la-union-europea/_jcr_content/root/container/container/intro/image.coreimg.jpeg/1715773816838/cinc-claus-nova-llei-inteligencia-artificial-ue.jpeg" width="200" >
+        <img class="imagen-parrafo" src="https://ined21.com/wp-content/uploads/2025/02/inteligencia-artificial-en-la-formacion-docente.jpg" width="200" >
+        <img class="imagen-parrafo" src="https://cdn-3.expansion.mx/dims4/default/9bb9c6b/2147483647/strip/true/crop/724x483+0+0/resize/1200x801!/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F58%2Fe5%2F2135f1e4406aa651514356665ece%2Feducacion-digital-mexico.jpg" width="200" >
+
+        <!-- Cuarto párrafo extra -->
+        <p>
+           En cuanto a los tipos y aplicaciones de inteligencia artificial, podemos destacar sistemas conversacionales como Chat GPT, que funciona como un generador de texto;
+            DeepSeek AI, enfocado en el manejo de datos complejos; y Grok X, especializado en el procesamiento de lenguaje natural. Estas aplicaciones se han vuelto cada vez
+             más accesibles para los usuarios, lo que permite que su uso se extienda desde tareas académicas hasta la resolución de problemas profesionales.
+        </p>
+        <img class="imagen-parrafo" src="https://www.muylinux.com/wp-content/uploads/2025/08/Grok.png" width="200" >
+        <img class="imagen-parrafo" src="https://pontia.tech/wp-content/uploads/2023/10/que-es-chat-gpt-1.jpg" width="200" >
+        <img class="imagen-parrafo" src="https://static.euronews.com/articles/stories/09/00/69/48/1440x810_cmsv2_4b3d5a33-60f6-5a9c-b545-18ffed37b354-9006948.jpg" width="200" >
+
+        <!-- Quinto párrafo extra -->
+        <p>
+            Finalmente, al analizar las ventajas y desventajas de la inteligencia artificial, se observa que entre sus beneficios se encuentran la eficiencia, la innovación y 
+            el apoyo en la toma de decisiones. Sin embargo, como desventajas, se presentan riesgos como el desempleo, la dependencia tecnológica y los dilemas éticos. La clave 
+            está en buscar un equilibrio donde los avances tecnológicos se apliquen para mejorar la calidad de vida, sin dejar de lado la protección de los valores humanos y 
+            sociales.
+        </p>
+        <img class="imagen-parrafo" src="https://idescubre.fundaciondescubre.es/files/2020/02/Salud-Inteligencia-artificial_0_1581087999.jpg" width="200"
+> <img class="imagen-parrafo" src="https://cdn-3.expansion.mx/dims4/default/044d152/2147483647/strip/true/crop/765x456+0+0/resize/1800x1073!/format/webp/quality/80/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F14%2F06%2F0ca26eab4f1ca4243bc59e1c2238%2Finteligencia-artificial-salud-mexico.jpg" width="200"
+><img class="imagen-parrafo" src="https://aulasimple.ai/blog/wp-content/uploads/2024/01/inteligencia-artificial-en-la-educacion-1024x585.jpg" width="200" 
+ ><img class="imagen-parrafo" src="https://cienciauanl.uanl.mx/wp-content/uploads/2025/04/Dependencia_emocional_IA.jpg" width="200" 
+><img class="imagen-parrafo" src="https://www.dineroenimagen.com/media/dinero/styles/original/public/images/2024/08/inteligencia-artificial-dependencia-emocional.jpg" width="200" 
+ > 
+ <!-- Tabla -->
+        <h2 style="text-align:center; color:green; font-family:Broadway; font-size:16pt; text-transform:uppercase;">
+  IA INTELIGENCIA ARTIFICIAL
+</h2>
+
+<table style="width:80%; border: 3px solid black; border-collapse: collapse; margin:20px;">
+  <tr>
+    <th style="border: 2px solid black; background-color:lightgreen; font-family:Broadway; font-size:18px;">ASPECTO</th>
+    <th style="border: 2px solid black; background-color:lightgreen; font-family:Broadway; font-size:18px;">VENTAJAS</th>
+    <th style="border: 2px solid black; background-color:lightgreen; font-family:Broadway; font-size:18px;">DESVENTAJAS</th>
+  </tr>
+
+  <tr>
+    <td style="border: 2px solid black; font-family: Arial; font-size:14px; color:green;"><a href="INNOVACIÓN.html">INNOVACIÓN</a></td>
+    <td style="border: 2px solid black; font-family: Verdana; font-size:16px; color:blue;">Impulsa avances en salud, transporte y comunicación</a></td>
+    <td style="border: 2px solid black; font-family: 'Times New Roman'; font-size:18px; color:red;">Altos costos de implementación y mantenimiento</a></td>
+  </tr>
+
+  <tr>
+    <td style="border: 2px solid black; font-family: Georgia; font-size:15px; color:purple;">AUTOMATIZACIÓN</a></td>
+    <td style="border: 2px solid black; font-family: Arial Black; font-size:14px; color:orange;">Procesos más rápidos y precisos</a></td>
+    <td style="border: 2px solid black; font-family: Courier; font-size:16px; color:brown;">Reemplazo de algunos empleos</a></td>
+  </tr>
+
+  <tr>
+    <td style="border: 2px solid black; font-family: Impact; font-size:18px; color:darkblue;">EFICENCIA</a></td>
+    <td style="border: 2px solid black; font-family: Tahoma; font-size:14px; color:darkgreen;">Reducción de errores y optimización de recursos</a></td>
+    <td style="border: 2px solid black; font-family: Calibri; font-size:16px; color:darkred;">Dependencia tecnológica</a></td>
+  </tr>
+
+  <tr>
+    <!-- Aquí la celda con el vínculo -->
+    <td style="border: 2px solid black; font-family: Cambria; font-size:15px; color:teal;">
+      <a href="soluciones.html" style="text-decoration:none; color:purple; font-weight:bold;">ACCESIBILIDAD</a></td>
+    </td>
+    <td style="border: 2px solid black; font-family: Consolas; font-size:16px; color:navy;">Información compleja disponible al instante</a></td>
+    <td style="border: 2px solid black; font-family: Comic Sans MS; font-size:17px; color:crimson;">Riesgo de privacidad y filtrado de datos</a></td>
+  </tr>
+</table>
+           
+        <!-- Pie de página -->
+        <footer>
+            <p>Sandra Zoé López Olivares – 3°B</p>
+            <img src="img/epo42.jpg" alt="Escuela">
+        </footer>
+
+    </div>
+</body>
+</html>
